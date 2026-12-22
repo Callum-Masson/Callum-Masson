@@ -1,10 +1,10 @@
 # Hi, I'm Callum Masson 👋
 
-I'm a Mechanical Engineering student at Imperial College London with a strong interest in applying mathematics, programming and machine learning to solve engineering and quantitative problems.
+I'm a Mechanical Engineering student at Imperial College London with a strong interest in applying mathematics, programming and machine learning to solve quantitative problems.
 
 I'm particularly interested in:
 
-- Machine learning
+- Project Management
 - Data analysis
 - Mechatronics
 - Control Systems
